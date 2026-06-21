@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/reactXO/static/css/main.2cb9a270.css",
+    "main.js": "/reactXO/static/js/main.91418ea1.js",
+    "index.html": "/reactXO/index.html",
+    "main.2cb9a270.css.map": "/reactXO/static/css/main.2cb9a270.css.map",
+    "main.91418ea1.js.map": "/reactXO/static/js/main.91418ea1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2cb9a270.css",
+    "static/js/main.91418ea1.js"
+  ]
+}
